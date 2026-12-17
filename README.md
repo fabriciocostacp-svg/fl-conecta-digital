@@ -1,88 +1,48 @@
-# 🌐 FL Conecta Digital
+# FL Conecta Digital — site institucional
+
+Site da FL Conecta Digital, onde ofereço criação de sites, landing pages, sistemas web e integrações para pequenas empresas. O objetivo da página é um só: transformar o visitante em uma conversa no WhatsApp, já com as informações de que preciso para fazer um orçamento.
+
+**[Acessar o site](https://flconectadigital.com.br)**
 
 ![Tela inicial do site da FL Conecta Digital](docs/preview.jpg)
 
-<p align="center">
-  <img src="assets/images/logo-fl-conecta.svg" alt="FL Conecta Digital" width="420">
-</p>
-
-<p align="center">
-  <strong>Sites, landing pages, sistemas web e soluções digitais para transformar presença online em oportunidades de negócio.</strong>
-</p>
-
-<p align="center">
-  <a href="https://flconectadigital.com.br"><strong>🌐 Acessar site oficial</strong></a>
-</p>
-
 ---
 
-## 📌 Sobre o projeto
+## Como o site converte
 
-Este repositório contém o site institucional da **FL Conecta Digital**, projeto voltado ao desenvolvimento de soluções digitais para empresas, profissionais e negócios locais.
+Em vez de um formulário que cai no e-mail e fica sem resposta, o visitante preenche um diagnóstico curto (nome, WhatsApp, tipo de negócio, cidade, necessidade e e-mail opcional). O script valida os campos e abre o WhatsApp com uma mensagem já montada. A conversa começa com contexto, sem precisar de back-end.
 
-A página apresenta serviços, benefícios, processo de atendimento, perguntas frequentes e um fluxo de diagnóstico que direciona o visitante para atendimento pelo WhatsApp.
+## Seções
 
-## ✨ Principais recursos
+- Benefícios de ter presença online
+- Serviços: sites, landing pages, sistemas web, integrações, manutenção e SEO básico
+- Processo de trabalho, da conversa inicial à publicação
+- Diagnóstico com envio para o WhatsApp
+- Perguntas frequentes em acordeão
 
-- 💻 Apresentação de serviços de criação de sites
-- 🚀 Landing pages para captação de clientes
-- ⚙️ Sistemas web personalizados
-- 📱 Layout responsivo
-- 💬 Integração direta com WhatsApp
-- 📝 Formulário de diagnóstico com validação
-- 💾 Registro local dos dados do formulário no navegador
-- ❓ Seção de perguntas frequentes
-- 🎬 Animações de entrada com IntersectionObserver
-- ♿ Suporte a prefers-reduced-motion
-- 📣 Integração com divulgação regional
+## Detalhes técnicos
 
-## 🛠️ Tecnologias
+- HTML, CSS e JavaScript puro, sem dependências
+- Validação de formulário no cliente (WhatsApp com DDD, formato de e-mail, campos obrigatórios)
+- Animações de entrada com `IntersectionObserver`, desligadas para quem ativa `prefers-reduced-motion`
+- Menu responsivo para celular
+- SEO local: meta tags, Open Graph, dados estruturados Schema.org (`ProfessionalService`), `sitemap.xml` e `robots.txt`
+- Publicado em hospedagem compartilhada (cPanel)
 
-- HTML5
-- CSS3
-- JavaScript
-- LocalStorage
-- WhatsApp URL API
-- Git e GitHub
-- Publicação via cPanel
+## Estrutura
 
-## 📁 Estrutura
-
-```text
-fl-conecta-digital/
-├── assets/
-│   └── images/
-│       └── logo-fl-conecta.svg
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
+```
 ├── index.html
-├── .gitignore
-└── README.md
+├── css/style.css
+├── js/script.js        menu, FAQ, animações e formulário
+├── assets/images/
+├── docs/preview.jpg
+├── robots.txt
+└── sitemap.xml
 ```
 
-## ▶️ Como executar
+Para rodar localmente basta abrir o `index.html` no navegador ou usar o Live Server do VS Code.
 
-Por ser um projeto estático, você pode abrir o `index.html` diretamente no navegador.
+## Autor
 
-Para desenvolvimento local, também pode usar uma extensão como **Live Server** no VS Code.
-
-## 🎯 Objetivo
-
-A FL Conecta Digital busca ajudar negócios a construir presença profissional na internet e gerar contatos através de sites, páginas de conversão, sistemas e integrações digitais.
-
-Este projeto também faz parte do meu portfólio prático de **Desenvolvimento Web**.
-
-## 👨‍💻 Desenvolvedor
-
-**Fabricio Costa Cyrillo Pereira**  
-Desenvolvedor Web Júnior · Estudante de Análise e Desenvolvimento de Sistemas
-
-- 🌐 [FL Conecta Digital](https://flconectadigital.com.br)
-- 💼 [LinkedIn](https://www.linkedin.com/in/fabricio-costa-b71b293a9)
-- 🐙 [GitHub](https://github.com/fabriciocostacp-svg)
-
----
-
-> Projeto em evolução contínua, desenvolvido para aplicação prática de desenvolvimento web, experiência do usuário e geração de oportunidades digitais.
+**Fabricio Costa** — [LinkedIn](https://www.linkedin.com/in/fabricio-costa-b71b293a9) · [GitHub](https://github.com/fabriciocostacp-svg)
